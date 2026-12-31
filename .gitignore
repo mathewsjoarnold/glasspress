@@ -1,0 +1,6 @@
+src-tauri/target/
+target/
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
