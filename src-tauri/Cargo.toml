@@ -3,7 +3,7 @@ name = "glasspress"
 version = "1.0.0"
 edition = "2021"
 description = "GlassPress — glass fluid PDF compressor"
-authors = ["mathe"]
+authors = ["Mathews Jo Arnold"]
 license = "MIT"
 
 [lib]
